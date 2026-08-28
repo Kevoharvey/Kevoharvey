@@ -167,7 +167,7 @@
 
 | Certification | Issuer | Date |
 |------------|------------|------------|
-| AWS Academy Graduate — Data Engineering | Amazon Web Services Academy | Jan 2026 |
+| Machine Learning With Python | IBM | August 2026
 | IBM Artificial Intelligence Fundamentals | IBM SkillsBuild | May 2026 |
 
 ---
@@ -177,7 +177,6 @@
 | Course | Provider |
 |----------|----------|
 | Machine Learning Specialization | Andrew Ng & DeepLearning.AI |
-| CS50: Introduction to Computer Science | Harvard University |
 
 ---
 
