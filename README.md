@@ -185,8 +185,6 @@
 | Course | Provider |
 |--------|----------|
 | Microsoft Machine Learning Engineer | Microsoft (Digital Egypt Pioneers Initiative) |
-| Meta Front-End Developer Professional Certificate | Meta |
-
 ---
 
 <div align="center">
