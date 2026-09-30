@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Kevin Harvey 👋
-### AI & Machine Learning Developer | Full-Stack Engineer from Egypt 🇪🇬
+### AI & Machine Learning Developer from Egypt 🇪🇬
 
 *Junior Artificial Intelligence Science student @ Galala University*
 
