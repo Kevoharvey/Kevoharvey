@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinharvey224/)
 
-</div>
+</div> 
 
 ---
 
@@ -35,6 +35,9 @@
 ### Frameworks & Libraries
 
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
@@ -53,6 +56,27 @@
 ---
 
 ## 🚀 Projects
+---
+### 🩺 [Derma-X-R{AI}](https://github.com/Kevoharvey/DermaXRAI)
+
+> AI-powered Derma app that uses Deep Learning to analyze skin photos and identify potential skin conditions.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+- 🧠 Fine-tuned ConvNeXt image classifiers (ImageNet-22k pretrained) for skin-condition classification
+- 🧹 Built a full data-cleaning pipeline over Derm1M plus extra Fitzpatrick17k images
+- 🌐 FastAPI backend that serves predictions to the app and suggests generic medicines for the top result
+- 📱 Kotlin Android app that takes skin photos; images are processed in memory and never stored
+- ⚠️ Educational/research project, not a medical diagnosis tool
+
+---
 
 ### ❤️ [Heart Disease Prediction System](https://github.com/YoussefTaha39/Heart-Disease-Prediction-Model)
 
