@@ -56,7 +56,7 @@
 ---
 
 ## 🚀 Projects
----
+
 ### 🩺 [Derma-X-R{AI}](https://github.com/Kevoharvey/DermaXRAI)
 
 > AI-powered Derma app that uses Deep Learning to analyze skin photos and identify potential skin conditions.
